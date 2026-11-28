@@ -1,7 +1,7 @@
 <Project>
 
   <PropertyGroup>
-    <OpenSilverVersion Condition=" '$(OpenSilverVersion)' == '' ">3.3.0</OpenSilverVersion>
+    <OpenSilverVersion Condition=" '$(OpenSilverVersion)' == '' ">3.4.0-preview-2026-11-26-113522-38977eab</OpenSilverVersion>
   </PropertyGroup>
 
 </Project>
